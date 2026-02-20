@@ -1,0 +1,8 @@
+services:
+  youtubedownloader:
+    build: .
+    container_name: yt-downloader-cli
+    volumes:
+      - ./indirilenler:/app/downloads
+    stdin_open: true
+    tty: true
