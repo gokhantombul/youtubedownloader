@@ -4,5 +4,6 @@ services:
     container_name: yt-downloader-cli
     volumes:
       - ./indirilenler:/app/downloads
+      - ./:/app/proje_koku   # YENİ: Proje ana dizinini Docker'a bağlıyoruz
     stdin_open: true
     tty: true
